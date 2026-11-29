@@ -525,13 +525,13 @@ input:focus-visible {
 /* DARK MODE */
 
 body:has(#dark-mode:checked) {
-  background-color: #111;
+  background-color: #000000;
   color: white;
 }
 
 body:has(#dark-mode:checked) .site-header,
 body:has(#dark-mode:checked) .mobile-nav {
-  background-color: #1c1c1c;
+  background-color: #000000;
   color: white;
 }
 
@@ -547,13 +547,13 @@ body:has(#dark-mode:checked) .featured-content {
 body:has(#dark-mode:checked) .featured h2,
 body:has(#dark-mode:checked) .featured a,
 body:has(#dark-mode:checked) .category {
-  color: #a5c3ff;
+  color: #6085ff;
 }
 
 body:has(#dark-mode:checked) .filters button {
   background-color: #222;
   color: white;
-  border-color: #a5c3ff;
+  border-color: #6085ff;
 }
 
 body:has(#dark-mode:checked) .filters button.active {
@@ -567,17 +567,24 @@ body:has(#dark-mode:checked) #article-search {
 }
 
 body:has(#dark-mode:checked) .section-heading a,
-body:has(#dark-mode:checked) .pagination a {
-  color: #a5c3ff;
+body:has(#dark-mode:checked) .pagination span {
+  color: #6085ff;
 }
 
-body:has(#dark-mode:checked) .pagination a[aria-current="page"] {
+body:has(#dark-mode:checked) .pagination span[aria-current="page"] {
   color: white;
 }
 
 body:has(#dark-mode:checked) .main-nav a[aria-current="page"],
 body:has(#dark-mode:checked) .mobile-nav a[aria-current="page"] {
   color: #6085ff;
+}
+
+body:has(#dark-mode:checked) .site-header,
+body:has(#dark-mode:checked) .mobile-nav,
+body:has(#dark-mode:checked) .site-footer {
+  background-color: #000000;
+  color: white;
 }
 
 
