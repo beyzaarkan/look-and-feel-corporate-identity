@@ -580,6 +580,10 @@ body:has(#dark-mode:checked) .mobile-nav a[aria-current="page"] {
   color: #6085ff;
 }
 
+body:has(#dark-mode:checked) .main-nav a:hover {
+  color: #6085ff;
+}
+
 body:has(#dark-mode:checked) .site-header,
 body:has(#dark-mode:checked) .mobile-nav,
 body:has(#dark-mode:checked) .site-footer {
@@ -614,6 +618,10 @@ body:has(#dark-mode:checked) .site-footer {
     color: #2250d0;
     font-weight: bold;
   }
+
+  .main-nav a:hover {
+  color: #2250d0;
+}
 
   .logo img {
     width: 130px;
