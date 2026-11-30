@@ -141,15 +141,15 @@ input:focus-visible {
   display: none;
 }
 
-.theme-checkbox:checked ~ .site-header .moon-icon {
+.theme-checkbox:checked + .theme-toggle .moon-icon {
   display: none;
 }
 
-.theme-checkbox:checked ~ .site-header .sun-icon {
+.theme-checkbox:checked + .theme-toggle .sun-icon {
   display: inline;
 }
 
-.theme-checkbox:focus-visible ~ .site-header .theme-toggle {
+.theme-checkbox:focus-visible + .theme-toggle {
   outline: 3px solid var(--focus-color);
   outline-offset: 3px;
 }
