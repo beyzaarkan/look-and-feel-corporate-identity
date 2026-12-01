@@ -174,17 +174,37 @@ input:focus-visible {
 
 .featured {
   display: grid;
-}
 
-.featured > img {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  & > img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  & h2 {
+    margin: 0.75rem 0 1rem;
+    color: var(--primary-color);
+    font-size: clamp(1.8rem, 6vw, 3rem);
+    line-height: 1.1;
+  }
+
+  & a {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: underline;
+  }
 }
 
 .featured-content {
   padding: 2rem 5%;
   background-color: #edf4ff;
+
+  & > p:not(.category) {
+    max-width: 45ch;
+    line-height: 1.6;
+  }
 }
 
 .category {
@@ -193,26 +213,6 @@ input:focus-visible {
   font-size: 0.8rem;
   font-weight: bold;
   text-transform: uppercase;
-}
-
-.featured h2 {
-  margin: 0.75rem 0 1rem;
-  color: var(--primary-color);
-  font-size: clamp(1.8rem, 6vw, 3rem);
-  line-height: 1.1;
-}
-
-.featured-content > p:not(.category) {
-  max-width: 45ch;
-  line-height: 1.6;
-}
-
-.featured a {
-  display: inline-block;
-  margin-top: 1rem;
-  color: var(--primary-color);
-  font-weight: bold;
-  text-decoration: underline;
 }
 
 
@@ -227,26 +227,26 @@ input:focus-visible {
   flex-direction: column;
   gap: 0.75rem;
   margin-bottom: 2rem;
-}
 
-.section-heading h2 {
-  margin: 0;
-  font-size: clamp(2rem, 6vw, 3rem);
-}
+  & h2 {
+    margin: 0;
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
 
-.section-heading a {
-  color: var(--primary-color);
-  font-weight: bold;
+  & a {
+    color: var(--primary-color);
+    font-weight: bold;
+  }
 }
 
 .article-tools {
   margin-bottom: 2rem;
-}
 
-.article-tools label {
-  display: block;
-  margin-bottom: 0.5rem;
-  font-weight: bold;
+  & label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+  }
 }
 
 #article-search {
@@ -269,19 +269,19 @@ input:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-}
 
-.filters button {
-  padding: 0.7rem 1rem;
-  border: 1px solid var(--primary-color);
-  border-radius: 2rem;
-  background-color: white;
-  color: var(--primary-color);
-}
+  & button {
+    padding: 0.7rem 1rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 2rem;
+    background-color: white;
+    color: var(--primary-color);
 
-.filters button.active {
-  background-color: var(--primary-color);
-  color: white;
+    &.active {
+      background-color: var(--primary-color);
+      color: white;
+    }
+  }
 }
 
 
