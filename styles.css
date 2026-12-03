@@ -394,36 +394,34 @@ input:focus-visible {
   align-items: center;
   gap: 0.5rem;
   margin-top: 3rem;
-}
 
-.pagination span {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 36px;
-  height: 40px;
-  padding: 0.4rem;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  color: #666;
-}
-
-.pagination span[aria-current="page"] {
-  background-color: var(--primary-color);
-  border-color: var(--primary-color);
-  color: white;
-  font-weight: bold;
-}
-
-/* Verberg pagina 4 en 5 op mobiel */
-.pagination .extra-page {
-  display: none;
-}
-
-/* Vanaf tablet alle paginanummers tonen */
-@media (min-width: 600px) {
-  .pagination .extra-page {
+  & span {
     display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    height: 40px;
+    padding: 0.4rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    color: #666;
+
+    &[aria-current="page"] {
+      background-color: var(--primary-color);
+      border-color: var(--primary-color);
+      color: white;
+      font-weight: bold;
+    }
+  }
+
+  /* Verberg pagina 4 en 5 op mobiel */
+  & .extra-page {
+    display: none;
+
+    /* Vanaf tablet alle paginanummers tonen */
+    @media (min-width: 600px) {
+      display: flex;
+    }
   }
 }
 
@@ -434,39 +432,39 @@ input:focus-visible {
   padding: 3rem 5%;
   background-color: var(--primary-color);
   color: white;
+
+  & h2 {
+    margin-top: 0;
+    font-size: clamp(2.5rem, 7vw, 4rem);
+  }
+
+  & form {
+    display: grid;
+    gap: 1rem;
+  }
+
+  & label {
+    font-weight: bold;
+  }
+
+  & input {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+  }
+
+  & button {
+    padding: 1rem 1.5rem;
+    border: none;
+    background-color: #ffd600;
+    color: #111;
+    font-weight: bold;
+  }
 }
 
 .newsletter-content {
   max-width: 90rem;
   margin: 0 auto;
-}
-
-.newsletter h2 {
-  margin-top: 0;
-  font-size: clamp(2.5rem, 7vw, 4rem);
-}
-
-.newsletter form {
-  display: grid;
-  gap: 1rem;
-}
-
-.newsletter label {
-  font-weight: bold;
-}
-
-.newsletter input {
-  width: 100%;
-  padding: 1rem;
-  border: none;
-}
-
-.newsletter button {
-  padding: 1rem 1.5rem;
-  border: none;
-  background-color: #ffd600;
-  color: #111;
-  font-weight: bold;
 }
 
 
